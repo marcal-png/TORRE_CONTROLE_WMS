@@ -8,10 +8,10 @@ rng = np.random.default_rng(42)
 RAW = Path("data/raw")
 RAW.mkdir(parents=True, exist_ok=True)
 
-DIAS = 90
+DIAS = 270
 N_SKUS = 300
 N_OPERADORES = 40
-N_MOV = 60_000
+N_MOV = 180_000
 RUAS = list("ABCDEF")
 
 # --- Endereços: rua / módulo / nível ---
