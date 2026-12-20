@@ -98,4 +98,4 @@ Na roteirização, a rota otimizada reduziu a distância total em cerca de 65% (
 
 ## Segurança
 
-Dados do WMS são da empresa. As pastas `data/raw/` e `data/processed/` e o arquivo `.env` estão no `.gitignore` e não devem ser versionados.# TORRE_CONTROLE_WMS
+Dados do WMS são da empresa. As pastas `data/raw/` e `data/processed/` e o arquivo `.env` estão no `.gitignore` e não devem ser versionados.
